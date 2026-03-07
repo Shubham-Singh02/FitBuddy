@@ -1,6 +1,6 @@
 # FitBuddy AI 
 
-FitBuddy AI is a generative AI-powered web application that creates highly personalized 7-day workout routines and targeted nutrition tips based on user profiles. It features a dynamic feedback loop, allowing users to tweak and regenerate their plans on the fly.
+FitBuddy AI is an intelligent web ecosystem that leverages Large Language Models (LLMs) to deliver hyper-personalized 7-day fitness and nutritional programming. Built with a focus on modularity and real-time user feedback, the platform bridges the gap between static fitness apps and dynamic AI coaching
 
 ## Team & Milestones Completed
 
@@ -41,3 +41,4 @@ fitbuddy/
     ├── index.html        # User input form
 
     └── result.html       # AI output and feedback loop
+
