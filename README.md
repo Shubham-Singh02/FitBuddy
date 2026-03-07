@@ -1,8 +1,8 @@
-# FitBuddy AI 🏋️‍♂️
+# FitBuddy AI 
 
 FitBuddy AI is a generative AI-powered web application that creates highly personalized 7-day workout routines and targeted nutrition tips based on user profiles. It features a dynamic feedback loop, allowing users to tweak and regenerate their plans on the fly.
 
-## 👥 Team & Milestones Completed
+## Team & Milestones Completed
 
 This project was developed by dividing core milestones across the team:
 
@@ -39,4 +39,5 @@ fitbuddy/
 └── templates/            # Jinja2 HTML templates
     ├── base.html         # Master layout and CSS
     ├── index.html        # User input form
+
     └── result.html       # AI output and feedback loop
